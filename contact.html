@@ -1,0 +1,57 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitGear - Contact & Order</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>FitGear Accessories</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cataloge.html">Catalogue</a></li>
+        <li><a href="contact.html" class="active">Contact & Order</a></li>
+        <li><a href="aboutus.html" > About us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Contact Us & Place an Order</h2>
+    <p>Fill in your details below and we’ll get back to you shortly!</p>
+    <form action="#" method="post">
+      <label>Name:</label><input type="text" required>
+      <label>Email:</label><input type="email" required>
+      <label>Phone:</label><input type="tel" required>
+      <label>Gender:"</label><input type="gender"required>
+  
+      <label>Product You Want:</label>
+      <select name="product"required>
+        <option value="yoga-mat"> Yoga mat</option>
+        <option value="Bouncy ball"> Bouncy ball</option>
+        <option value="Dumbbells"> Dumbbells</option>
+        <option value="Resistance Band">Resistance Band </option>
+        <option value="Dumbbells- lbs">Dumbbells-lbs</option>
+        <option value="Pull-Up Rod">Pull-up rod</option>
+        <option value="Boxing gloves">Boxing gloves</option>
+        <option value="Punching bag">Punching bag</option>
+        <option value="Wrist Wraps">Wrist wrap</option>
+        <option value="Abbs Roller">Abbs roller</option>
+        <option value="Skipping Rope">Skipping rope</option>
+        <option value="Dumbellset">Dumbellset</option>
+      </select>
+      <label>Quantity:</label><input type="number" min="1" required>
+      <label>Address:</label><textarea required></textarea>
+      <button type="submit">Place Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>📍 Mumbai, India | 📞 +91 98765 43210 | ✉️ support@fitgear.com</p>
+    <p>© 2025 FitGear. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

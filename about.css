@@ -1,0 +1,128 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #000000;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a.active, nav a:hover {
+  color: #78d6ee;
+  border-bottom: 2px solid #78d6ee;
+  padding-bottom: 3px;
+}
+
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+header p {
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+.about-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 2rem;
+  background-color: #dcdddd;
+}
+
+.about-content {
+  flex: 1 1 400px;
+  padding: 1rem 2rem;
+}
+
+.about-content h2 {
+  color: #6274da;
+  margin-bottom: 1rem;
+}
+
+.about-content p {
+  font-size: 1.1rem;
+}
+
+.about-image {
+  flex: 1 1 350px;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(161, 237, 247, 0.4);
+}
+
+section {
+  padding: 3rem 2rem;
+}
+
+section h2 {
+  color: #000000;
+  margin-bottom: 1rem;
+}
+
+.mission, .experience, .connect {
+  background-color: #f2f4f5;
+  margin: 2rem 0;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 0 10px rgba(255, 102, 0, 0.3);
+}
+
+.connect ul {
+  list-style: none;
+  padding: 0;
+}
+
+.connect li {
+  margin: 0.5rem 0;
+}
+
+footer {
+  text-align: center;
+  background-color:#000000;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  color: #000000;
+  border-top: 1px solid #333;
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image img {
+    max-width: 300px;
+  }
+}
